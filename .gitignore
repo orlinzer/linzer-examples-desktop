@@ -1,3 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+dist-renderer/
+release/
+out/
+
+# Testing & coverage
+coverage/
+
 # Environment & secrets
 .env
 .env.*
@@ -17,5 +30,6 @@ Thumbs.db
 
 # Logs & temporary files
 *.log
+npm-debug.log*
 tmp/
 temp/

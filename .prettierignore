@@ -1,0 +1,6 @@
+dist-electron/
+dist-renderer/
+node_modules/
+release/
+coverage/
+package-lock.json
