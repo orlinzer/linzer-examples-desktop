@@ -1,0 +1,4 @@
+title = "linzer-examples-desktop Gitleaks Configuration"
+
+[extend]
+useDefault = true
